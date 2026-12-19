@@ -8,6 +8,9 @@
 [![GitHub Stars](https://img.shields.io/github/stars/muhammad-fiaz/dotsetup)](https://github.com/muhammad-fiaz/dotsetup/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/muhammad-fiaz/dotsetup)](https://github.com/muhammad-fiaz/dotsetup/network)
 
+> [!WARNING]
+> **This project is discontinued and deprecated.** It is no longer actively maintained and will not receive future updates or bug fixes.
+
 **DotSetup** is a Python package designed for flexible configuration management, supporting `.ini`, `.json`, `.env`, and custom file types. Simplify the storage and retrieval of settings in your projects effortlessly.
 
 ## Table of Contents
